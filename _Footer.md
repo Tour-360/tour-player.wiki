@@ -1,1 +1,1 @@
-[Tour-360.ru](http://tour-360.ru)
+[Tour-360.ru](http://tour-360.ru) — [tour-player](https://github.com/Tour-360/tour-player)
